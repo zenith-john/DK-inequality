@@ -1,0 +1,18 @@
+name = "dk_inequality"
+version = "0.1.0"
+defaultTargets = ["DKInequality", "DKInequalityChecks"]
+testDriver = "DKInequalityChecks"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "e0e414ce57522ba17560057ad0d7f2edab91bf0c"
+
+[[lean_lib]]
+name = "DKInequality"
+
+[[lean_lib]]
+name = "DKInequalityChecks"
+
+[[lean_lib]]
+name = "DKInequalityCompletion"
